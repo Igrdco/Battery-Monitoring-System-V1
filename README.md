@@ -8,6 +8,8 @@ O projeto realiza a medição da tensão e da corrente utilizando o sensor INA21
 
 Quando a temperatura de uma das duas células ultrapassa um determinado limiar (threshold), um buzzer é acionado como mecanismo de alerta.
 
+A montagem do circuito em protoboard foi necessária para validar o circuito (teste em bancada), antes da produção da placa de circuito impresso do mesmo.
+
 <img width="864" height="644" alt="image2" src="https://github.com/user-attachments/assets/20fb2ef1-821b-48f1-864e-41f16faad96a" />
 
 ## Bill of Materials

@@ -12,7 +12,7 @@ A montagem do circuito em protoboard foi necessária para validar o circuito (te
 
 <img width="864" height="644" alt="image2" src="https://github.com/user-attachments/assets/20fb2ef1-821b-48f1-864e-41f16faad96a" />
 
-## Bill of Materials
+## Lista de Materiais
 
 - Duas células de bateria de 4 V
 - Dois sensores de corrente e tensão INA219

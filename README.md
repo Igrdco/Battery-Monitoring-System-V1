@@ -28,6 +28,7 @@ A montagem do circuito em protoboard foi necessária para validar o circuito (te
 <img width="933" height="610" alt="image8" src="https://github.com/user-attachments/assets/47d35b67-6dc3-4879-a6f1-4c66449a1143" />
 
 Projeto realizado para disciplica de Laboratório de Sistemas Embarcados
-Feito por: Igor Dela Costa de Oliveira e Thomas Johann Hillermann Gomes
+
+Feito por: Igor Dela Costa e Thomas Johann
 
 
